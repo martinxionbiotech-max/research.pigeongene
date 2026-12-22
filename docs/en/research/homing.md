@@ -65,6 +65,46 @@ Genetic research on homing ability is still at an exploratory stage and calls fo
 - **Candidate-gene associations as diagnostic tools.** Association results from exploratory studies are not a basis for selection decisions on their own.
 - **Genetics as a substitute for race results.** Pedigree and race performance remain the best available evidence for homing ability.
 
+## Desk simulation: how fast does selection move homing ability?
+
+[Simulation] This section is a desk calculation from stated assumptions. It is not a measurement, a clinical finding, or advice about health.
+
+If homing ability behaves like a quantitative trait, the breeder's equation predicts how far one generation of selection moves its mean:
+
+R = h² × S, where S = i × σ
+
+S is the selection differential (how much better the chosen breeders are than the population average), i is the selection intensity, and σ is the phenotypic standard deviation.
+
+**Assumptions.** Homing ability is treated as one quantitative trait measured on a single scale; heritability h² is assumed, not measured; selection is truncation selection on that trait; one generation; no inbreeding depression; constant variance.
+
+**Parameters**
+
+| Parameter | Value | Range | Source |
+|---|---|---|---|
+| Heritability h² | 0.2 | 0.05–0.3 | Author assumption, not a measured estimate |
+| Selection intensity i | 1.76 (top 10%) | 1.27 (top 25%) – 2.06 (top 5%) | Truncation selection on a normal distribution |
+| Phenotypic SD σ | 1 unit | — | Scale-free: results are in σ |
+
+**Calculation**
+
+R = h² × i × σ, so R/σ = h² × i.
+At h² = 0.2 and i = 1.76: R = 0.35 σ per generation.
+
+**Result**
+
+| h² | Top 25% (i = 1.27) | Top 10% (i = 1.76) | Top 5% (i = 2.06) |
+|---|---|---|---|
+| 0.05 | 0.06 σ | 0.09 σ | 0.10 σ |
+| 0.10 | 0.13 σ | 0.18 σ | 0.21 σ |
+| 0.20 | 0.25 σ | 0.35 σ | 0.41 σ |
+| 0.30 | 0.38 σ | 0.53 σ | 0.62 σ |
+
+**Sensitivity.** The answer is proportional to h²: cutting the assumed heritability from 0.2 to 0.05 cuts the gain to a quarter (0.09 σ). Tightening selection from the top 25% to the top 5% raises the intensity from 1.27 to 2.06 — about 60% more gain — so heritability matters more than how hard you select.
+
+**Limits.** Heritability for homing is not established — the values here are assumptions, and the table is a sensitivity map, not a prediction. σ stays in standard-deviation units because the trait's scale is arbitrary. The model ignores genotype-by-environment effects, inbreeding depression, variance changing under selection, and the fact that race results also measure training and luck.
+
+**What follows.** Even at a generous h² of 0.2, selecting the top 10% shifts the mean by about a third of a standard deviation per generation — roughly 1.76 σ over five generations if the parameters held. That is real progress, and far too slow for a single-locus DNA test to matter much on its own. Pedigree and race results accumulate exactly this kind of gain.
+
 ## Relevance to racing pigeons
 
 For fanciers and breeders:
@@ -72,6 +112,10 @@ For fanciers and breeders:
 - homing ability is one of the core goals of selection, but it is an overall polygenic trait;
 - pedigree and race results remain the most reliable basis for judging homing ability;
 - gene testing can serve as reference information, but it cannot replace the actual assessment of homing performance.
+
+## Our view: what the homing evidence justifies
+
+[Opinion] Our view: homing is a polygenic trait with several plausible mechanisms and no validated gene test, so breeding decisions should still rest on pedigree and race results; the value of this page is to stop a candidate-gene result from being read as a verdict. Evidence: the selection-signature study points to many loci, DRD4, CRY1 and CASK remain exploratory candidates, and the desk simulation shows gains of about 0.35 σ per generation at a generous h² of 0.2. Disclosure: this site is run by the laboratory that sells pigeon DNA tests, so we gain if you test — that is a reason to read our caveats skeptically, not a reason to skip them. Counterexample: if a locus with a large, replicated effect on homing existed, pedigree and race results would no longer be the only practical tool; the evidence available today is not there.
 
 ## Key points
 
